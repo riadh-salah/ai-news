@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/28-11-2026 -- 08-AM.html`](news/28-11-2026%20--%2008-AM.html) — أحدث إصدار (Wix Astro 2 Arabic · Gong Engage AI 4 Arabic · Typeform AI Insights 3 Arabic · Calendly AI Scheduling 3 Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/28-11-2026 -- 04-PM.html`](news/28-11-2026%20--%2004-PM.html) — أحدث إصدار (PandaDoc AI Rooms 3 Arabic · Braze Sage AI 3 Arabic · HubSpot Customer Agent 2 Arabic · Synthesia AI Video Avatars 3 Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
