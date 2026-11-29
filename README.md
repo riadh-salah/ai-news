@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/29-11-2026 -- 12-AM.html`](news/29-11-2026%20--%2012-AM.html) — أحدث إصدار (Contentful AI 3 Arabic · Iterable AI Journeys 3 Arabic · Personio AI HR 3 Arabic · Navan AI Travel 3 Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/29-11-2026 -- 08-AM.html`](news/29-11-2026%20--%2008-AM.html) — أحدث إصدار (Salesforce Agentforce 3 Arabic · Klaviyo AI Marketing 3 Arabic · Dropbox Dash 3 Arabic · Freshworks Freddy AI 4 Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
