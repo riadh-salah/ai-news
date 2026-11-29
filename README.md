@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/28-11-2026 -- 04-PM.html`](news/28-11-2026%20--%2004-PM.html) — أحدث إصدار (PandaDoc AI Rooms 3 Arabic · Braze Sage AI 3 Arabic · HubSpot Customer Agent 2 Arabic · Synthesia AI Video Avatars 3 Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/29-11-2026 -- 12-AM.html`](news/29-11-2026%20--%2012-AM.html) — أحدث إصدار (Contentful AI 3 Arabic · Iterable AI Journeys 3 Arabic · Personio AI HR 3 Arabic · Navan AI Travel 3 Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
