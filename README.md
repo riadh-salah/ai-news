@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/29-11-2026 -- 04-PM.html`](news/29-11-2026%20--%2004-PM.html) — أحدث إصدار (Semrush AI Toolkit 4 Arabic · MuleSoft Anypoint AI 3 Arabic · Lattice AI HR 3 Arabic · Xero JAX AI 3 Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/30-11-2026 -- 12-AM.html`](news/29-11-2026%20--%2012-AM.html) — أحدث إصدار (Contentful AI 3 Arabic · Iterable AI Journeys 3 Arabic · Personio AI HR 3 Arabic · Navan AI Travel 3 Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
