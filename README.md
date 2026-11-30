@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/30-11-2026 -- 08-AM.html`](news/30-11-2026%20--%2008-AM.html) — أحدث إصدار (Atlassian Rovo 3 Arabic · Zoom AI Companion 3 Arabic · monday.com AI Blocks 3 Arabic · Intercom Fin 3 Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/30-11-2026 -- 04-PM.html`](news/30-11-2026%20--%2004-PM.html) — أحدث إصدار (HubSpot Breeze AI 3 Arabic · Canva Magic Studio 4 Arabic · Shopify Sidekick 3 Arabic · Notion AI 3.5 Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
