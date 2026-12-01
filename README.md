@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/01-12-2026 -- 12-AM.html`](news/01-12-2026%20--%2012-AM.html) — أحدث إصدار (GitLab Duo 4 Arabic · Amplitude AI Guidance 3 Arabic · Okta Identity AI 3 Arabic · Sprinklr Service AI 3 Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/01-12-2026 -- 08-AM.html`](news/01-12-2026%20--%2008-AM.html) — أحدث إصدار (Misraj Workforces 2 Arabic · Misraj Baseer 2 Arabic · X-Shift Agentic AI 2 Arabic · Voysera Voice AI 2 Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
