@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/30-11-2026 -- 04-PM.html`](news/30-11-2026%20--%2004-PM.html) — أحدث إصدار (HubSpot Breeze AI 3 Arabic · Canva Magic Studio 4 Arabic · Shopify Sidekick 3 Arabic · Notion AI 3.5 Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/01-12-2026 -- 12-AM.html`](news/01-12-2026%20--%2012-AM.html) — أحدث إصدار (GitLab Duo 4 Arabic · Amplitude AI Guidance 3 Arabic · Okta Identity AI 3 Arabic · Sprinklr Service AI 3 Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
