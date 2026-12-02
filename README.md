@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/01-12-2026 -- 04-PM.html`](news/01-12-2026%20--%2004-PM.html) — أحدث إصدار (Zapier Agent-Built Zaps 2 Arabic · Honeycomb Goal Agents Arabic · AWS Quick Workspace Arabic · Datadog Bits AI 2 Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/02-12-2026 -- 12-AM.html`](news/02-12-2026%20--%2012-AM.html) — أحدث إصدار (Google Workspace Studio Arabic · Claude Managed Agents Bedrock Arabic · AWS Context Arabic · AWS Continuum for Agents Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
