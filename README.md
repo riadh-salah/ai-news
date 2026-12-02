@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/02-12-2026 -- 12-AM.html`](news/02-12-2026%20--%2012-AM.html) — أحدث إصدار (Google Workspace Studio Arabic · Claude Managed Agents Bedrock Arabic · AWS Context Arabic · AWS Continuum for Agents Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/02-12-2026 -- 08-AM.html`](news/02-12-2026%20--%2008-AM.html) — أحدث إصدار (AWS AgentCore Payments Arabic · OpenAI AWS re:Invent Arabic · Gemini 4 Neon Arabic · Microsoft Copilot GPT-6.2 Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
