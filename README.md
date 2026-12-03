@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/03-12-2026 -- 12-AM.html`](news/03-12-2026%20--%2012-AM.html) — أحدث إصدار (AWS Greenlight Arabic · Amazon Bedrock Gateway Arabic · Google Antigravity Literature Arabic · Gemini 4 Live Translate Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/03-12-2026 -- 08-AM.html`](news/03-12-2026%20--%2008-AM.html) — أحدث إصدار (Ai2 MolmoWeb 2 Arabic · Perplexity Code Mode Arabic · Superhuman Docs Agents Arabic · AWS AI Factories Frontier Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
