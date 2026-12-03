@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/03-12-2026 -- 08-AM.html`](news/03-12-2026%20--%2008-AM.html) — أحدث إصدار (Ai2 MolmoWeb 2 Arabic · Perplexity Code Mode Arabic · Superhuman Docs Agents Arabic · AWS AI Factories Frontier Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/03-12-2026 -- 04-PM.html`](news/03-12-2026%20--%2004-PM.html) — أحدث إصدار (Salesforce AIforce MCP Arabic · Vercel MCP AI Gateway Arabic · Claude Managed Agents Bedrock Arabic · Gemini 4 Live Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
