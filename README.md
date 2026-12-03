@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/02-12-2026 -- 04-PM.html`](news/02-12-2026%20--%2004-PM.html) — أحدث إصدار (OpenAI ChatGPT Dots Arabic · Amazon Ergo 1.0 Arabic · Ai2 DR Tulu 2 Arabic · AWS Assurance Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/03-12-2026 -- 12-AM.html`](news/03-12-2026%20--%2012-AM.html) — أحدث إصدار (AWS Greenlight Arabic · Amazon Bedrock Gateway Arabic · Google Antigravity Literature Arabic · Gemini 4 Live Translate Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
