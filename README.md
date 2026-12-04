@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/04-12-2026 -- 08-AM.html`](news/04-12-2026%20--%2008-AM.html) — أحدث إصدار (LangSmith Agent Builder Arabic · Langflow 1.7 MCP Arabic · Replit Agent MCP Arabic · Agentic AI Foundation MCP Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/04-12-2026 -- 04-PM.html`](news/04-12-2026%20--%2004-PM.html) — أحدث إصدار (GPT-5.1 Codex Max API Arabic · Vercel AI SDK 6 Arabic · Disney Sora Licensing Arabic · Cursor Codex Agent Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
