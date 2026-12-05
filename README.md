@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/05-12-2026 -- 08-AM.html`](news/05-12-2026%20--%2008-AM.html) — أحدث إصدار (GPT-5.2 Arabic · Gemini 3 Flash Arabic · Claude Skills Open Standard Arabic · Google A2UI Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/05-12-2026 -- 04-PM.html`](news/05-12-2026%20--%2004-PM.html) — أحدث إصدار (GPT-5.2-Codex Arabic · Google Disco GenTabs Arabic · Gemini SynthID Video Verification Arabic · Gemini 2.5 Flash Native Audio Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
