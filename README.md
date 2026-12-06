@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/06-12-2026 -- 12-AM.html`](news/06-12-2026%20--%2012-AM.html) — أحدث إصدار (Anthropic Bun Claude Code Arabic · Google DeepSearchQA Arabic · Gemini Nano Banana Pro Search Arabic · Google Antigravity IDE Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/320-06-12-2026 -- 08-AM.html`](news/320-06-12-2026%20--%2008-AM.html) — أحدث إصدار #320 (Cursor Debug Mode Arabic · Mistral Devstral 2 Vibe CLI Arabic · Meta Ads MCP Arabic · Adobe ChatGPT Apps Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
