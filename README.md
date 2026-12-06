@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/320-06-12-2026 -- 08-AM.html`](news/320-06-12-2026%20--%2008-AM.html) — أحدث إصدار #320 (Cursor Debug Mode Arabic · Mistral Devstral 2 Vibe CLI Arabic · Meta Ads MCP Arabic · Adobe ChatGPT Apps Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/321-06-12-2026 -- 04-PM.html`](news/321-06-12-2026%20--%2004-PM.html) — أحدث إصدار #321 (ChatGPT Dots Arabic · Gemini 4 Live Arabic · Gemini Tasks Arabic · Claude Managed Agents Bedrock Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
