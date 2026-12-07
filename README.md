@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/321-06-12-2026 -- 04-PM.html`](news/321-06-12-2026%20--%2004-PM.html) — أحدث إصدار #321 (ChatGPT Dots Arabic · Gemini 4 Live Arabic · Gemini Tasks Arabic · Claude Managed Agents Bedrock Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/322-07-12-2026 -- 12-AM.html`](news/322-07-12-2026%20--%2012-AM.html) — أحدث إصدار #322 (GPT-6.2 Cyber Arabic · MedGemma 2 Arabic · MAI Transcribe 2.5 Arabic · Muse Charm Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
