@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/322-07-12-2026 -- 12-AM.html`](news/322-07-12-2026%20--%2012-AM.html) — أحدث إصدار #322 (GPT-6.2 Cyber Arabic · MedGemma 2 Arabic · MAI Transcribe 2.5 Arabic · Muse Charm Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/323-07-12-2026 -- 08-AM.html`](news/323-07-12-2026%20--%2008-AM.html) — أحدث إصدار #323 (Pillowfort Arabic · Claude Apple Watch Arabic · Claude Personal Finance Arabic · Yolias Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
