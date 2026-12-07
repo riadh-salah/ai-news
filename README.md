@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/323-07-12-2026 -- 08-AM.html`](news/323-07-12-2026%20--%2008-AM.html) — أحدث إصدار #323 (Pillowfort Arabic · Claude Apple Watch Arabic · Claude Personal Finance Arabic · Yolias Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/324-07-12-2026 -- 04-PM.html`](news/324-07-12-2026%20--%2004-PM.html) — أحدث إصدار #324 (Muse EU Arabic · Fluree Nakaya Arabic · Qwen4-35B-A3B Arabic · Notion Notetaker Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
