@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/324-07-12-2026 -- 04-PM.html`](news/324-07-12-2026%20--%2004-PM.html) — أحدث إصدار #324 (Muse EU Arabic · Fluree Nakaya Arabic · Qwen4-35B-A3B Arabic · Notion Notetaker Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/325-08-12-2026 -- 12-AM.html`](news/325-08-12-2026%20--%2012-AM.html) — أحدث إصدار #325 (Krea Bots Arabic · Gemini system_input Arabic · Zapier Agent Zaps Arabic · YandexGPT 4 Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
