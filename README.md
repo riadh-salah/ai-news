@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/325-08-12-2026 -- 12-AM.html`](news/325-08-12-2026%20--%2012-AM.html) — أحدث إصدار #325 (Krea Bots Arabic · Gemini system_input Arabic · Zapier Agent Zaps Arabic · YandexGPT 4 Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/326-08-12-2026 -- 08-AM.html`](news/326-08-12-2026%20--%2008-AM.html) — أحدث إصدار #326 (GitHub Copilot Fusion Arabic · NVIDIA Nemotron-Labs-Sigma Arabic · Emergent Video Agent Arabic · NOFire Control Room Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
