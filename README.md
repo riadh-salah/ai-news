@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/326-08-12-2026 -- 08-AM.html`](news/326-08-12-2026%20--%2008-AM.html) — أحدث إصدار #326 (GitHub Copilot Fusion Arabic · NVIDIA Nemotron-Labs-Sigma Arabic · Emergent Video Agent Arabic · NOFire Control Room Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/327-08-12-2026 -- 04-PM.html`](news/327-08-12-2026%20--%2004-PM.html) — أحدث إصدار #327 (Meta Muse Arabic · AWS Greenlight Arabic · Microsoft Service Agent Arabic · Guidewire Concierge Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
