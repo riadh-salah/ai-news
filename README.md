@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/328-09-12-2026 -- 12-AM.html`](news/328-09-12-2026%20--%2012-AM.html) — أحدث إصدار #328 (Gentoro OneMCP Arabic · Mistral Devstral 2 Arabic · ToolHive vMCP Arabic · Google Interactions Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/329-09-12-2026 -- 08-AM.html`](news/329-09-12-2026%20--%2008-AM.html) — أحدث إصدار #329 (OpenAI GPT-5.2 Arabic · Gemini 3 Flash Arabic · Microsoft Foundry GPT-5.2 Arabic · Google Antigravity Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
