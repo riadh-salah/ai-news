@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/329-09-12-2026 -- 08-AM.html`](news/329-09-12-2026%20--%2008-AM.html) — أحدث إصدار #329 (OpenAI GPT-5.2 Arabic · Gemini 3 Flash Arabic · Microsoft Foundry GPT-5.2 Arabic · Google Antigravity Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/330-09-12-2026 -- 04-PM.html`](news/330-09-12-2026%20--%2004-PM.html) — أحدث إصدار #330 (Anthropic Accenture Business Group Arabic · Google Cloud Managed MCP Arabic · LangSmith Agent Builder Arabic · Snowflake Claude Partnership Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
