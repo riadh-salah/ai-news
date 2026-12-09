@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/327-08-12-2026 -- 04-PM.html`](news/327-08-12-2026%20--%2004-PM.html) — أحدث إصدار #327 (Meta Muse Arabic · AWS Greenlight Arabic · Microsoft Service Agent Arabic · Guidewire Concierge Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/328-09-12-2026 -- 12-AM.html`](news/328-09-12-2026%20--%2012-AM.html) — أحدث إصدار #328 (Gentoro OneMCP Arabic · Mistral Devstral 2 Arabic · ToolHive vMCP Arabic · Google Interactions Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
