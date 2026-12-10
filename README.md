@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/331-10-12-2026 -- 12-AM.html`](news/331-10-12-2026%20--%2012-AM.html) — أحدث إصدار #331 (Google Workspace Studio Arabic · Anthropic Skills Open Standard Arabic · Microsoft Copilot Business Arabic · Perplexity Comet Browser Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/332-10-12-2026 -- 08-AM.html`](news/332-10-12-2026%20--%2008-AM.html) — أحدث إصدار #332 (AWS Kiro Autonomous Agent Arabic · Amazon Nova Act Arabic · AWS Bedrock AgentCore Policy Arabic · Meta Metamate Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
