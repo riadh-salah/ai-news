@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/332-10-12-2026 -- 08-AM.html`](news/332-10-12-2026%20--%2008-AM.html) — أحدث إصدار #332 (AWS Kiro Autonomous Agent Arabic · Amazon Nova Act Arabic · AWS Bedrock AgentCore Policy Arabic · Meta Metamate Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/333-10-12-2026 -- 04-PM.html`](news/333-10-12-2026%20--%2004-PM.html) — أحدث إصدار #333 (Google Gemini Agent Minis Arabic · Shopify Agentic Storefronts Arabic · Stripe Agentic Commerce Suite Arabic · Adobe CX Enterprise Coworker Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
