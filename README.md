@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/330-09-12-2026 -- 04-PM.html`](news/330-09-12-2026%20--%2004-PM.html) — أحدث إصدار #330 (Anthropic Accenture Business Group Arabic · Google Cloud Managed MCP Arabic · LangSmith Agent Builder Arabic · Snowflake Claude Partnership Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/331-10-12-2026 -- 12-AM.html`](news/331-10-12-2026%20--%2012-AM.html) — أحدث إصدار #331 (Google Workspace Studio Arabic · Anthropic Skills Open Standard Arabic · Microsoft Copilot Business Arabic · Perplexity Comet Browser Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
