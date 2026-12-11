@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/335-11-12-2026 -- 08-AM.html`](news/335-11-12-2026%20--%2008-AM.html) — أحدث إصدار #335 (Glean Autonomous Agents Arabic · Couchbase Capella AI Services Arabic · Solace Agent Mesh Enterprise Arabic · OpenAI Codex Skills Experimental Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/336-11-12-2026 -- 04-PM.html`](news/336-11-12-2026%20--%2004-PM.html) — أحدث إصدار #336 (SoftBank AGENTIC STAR Arabic · Tetrate Agent Router Enterprise Arabic · Atlassian Rovo Agents Scenarios Arabic · Sierra Agent OS 2 Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
