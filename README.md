@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/334-11-12-2026 -- 12-AM.html`](news/334-11-12-2026%20--%2012-AM.html) — أحدث إصدار #334 (Microsoft Foundry IQ Arabic · Anthropic Agent Skills Open Standard Arabic · Salesforce Agentforce Sales in ChatGPT Arabic · ServiceNow Workplace Advisor Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/335-11-12-2026 -- 08-AM.html`](news/335-11-12-2026%20--%2008-AM.html) — أحدث إصدار #335 (Glean Autonomous Agents Arabic · Couchbase Capella AI Services Arabic · Solace Agent Mesh Enterprise Arabic · OpenAI Codex Skills Experimental Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
