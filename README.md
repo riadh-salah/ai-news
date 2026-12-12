@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/337-12-12-2026 -- 12-AM.html`](news/337-12-12-2026%20--%2012-AM.html) — أحدث إصدار #337 (Asteroid Astro Arabic · Cleric AI SRE Arabic · Simular 1.0 Arabic · Cotera Datasets Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/338-12-12-2026 -- 08-AM.html`](news/338-12-12-2026%20--%2008-AM.html) — أحدث إصدار #338 (Anaplan CoModeler Arabic · Salesforce Agentforce 360 AWS Arabic · ThoughtSpot Spotter Agents Arabic · ChatGPT Images GPT Image 1.5 Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
