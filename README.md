@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/338-12-12-2026 -- 08-AM.html`](news/338-12-12-2026%20--%2008-AM.html) — أحدث إصدار #338 (Anaplan CoModeler Arabic · Salesforce Agentforce 360 AWS Arabic · ThoughtSpot Spotter Agents Arabic · ChatGPT Images GPT Image 1.5 Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/339-12-12-2026 -- 04-PM.html`](news/339-12-12-2026%20--%2004-PM.html) — أحدث إصدار #339 (Appwrite Imagine Arabic · Evalyze AI Investor Matching Arabic · Basedash Autopilot Arabic · Claude Opus 4.5 Microsoft Foundry Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
