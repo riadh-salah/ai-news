@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/336-11-12-2026 -- 04-PM.html`](news/336-11-12-2026%20--%2004-PM.html) — أحدث إصدار #336 (SoftBank AGENTIC STAR Arabic · Tetrate Agent Router Enterprise Arabic · Atlassian Rovo Agents Scenarios Arabic · Sierra Agent OS 2 Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/337-12-12-2026 -- 12-AM.html`](news/337-12-12-2026%20--%2012-AM.html) — أحدث إصدار #337 (Asteroid Astro Arabic · Cleric AI SRE Arabic · Simular 1.0 Arabic · Cotera Datasets Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
