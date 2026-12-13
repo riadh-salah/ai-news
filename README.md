@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/341-13-12-2026 -- 08-AM.html`](news/341-13-12-2026%20--%2008-AM.html) — أحدث إصدار #341 (LangChain Polly Arabic · AutonomyAI Studio Arabic · Piebald Arabic · Pillar Security RedGraph Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/342-13-12-2026 -- 04-PM.html`](news/342-13-12-2026%20--%2004-PM.html) — أحدث إصدار #342 (AWS Security Agent Arabic · AWS DevOps Agent Arabic · SecurityPal Concierge Agents Arabic · iOPEX Command Agents Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
