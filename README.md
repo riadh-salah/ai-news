@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/340-13-12-2026 -- 12-AM.html`](news/340-13-12-2026%20--%2012-AM.html) — أحدث إصدار #340 (Google Workspace Studio Arabic · LangSmith Agent Builder Arabic · Amazon Nova Act Arabic · Airia Agent Builder Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/341-13-12-2026 -- 08-AM.html`](news/341-13-12-2026%20--%2008-AM.html) — أحدث إصدار #341 (LangChain Polly Arabic · AutonomyAI Studio Arabic · Piebald Arabic · Pillar Security RedGraph Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
