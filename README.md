@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/339-12-12-2026 -- 04-PM.html`](news/339-12-12-2026%20--%2004-PM.html) — أحدث إصدار #339 (Appwrite Imagine Arabic · Evalyze AI Investor Matching Arabic · Basedash Autopilot Arabic · Claude Opus 4.5 Microsoft Foundry Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/340-13-12-2026 -- 12-AM.html`](news/340-13-12-2026%20--%2012-AM.html) — أحدث إصدار #340 (Google Workspace Studio Arabic · LangSmith Agent Builder Arabic · Amazon Nova Act Arabic · Airia Agent Builder Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
