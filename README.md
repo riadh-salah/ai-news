@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/344-14-12-2026 -- 08-AM.html`](news/344-14-12-2026%20--%2008-AM.html) — أحدث إصدار #344 (OpenAGI Lux Arabic · Castari Arabic · Paygent Arabic · Microsoft Copilot Studio External Agents Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/345-14-12-2026 -- 04-PM.html`](news/345-14-12-2026%20--%2004-PM.html) — أحدث إصدار #345 (Claude Integrations Arabic · Questflow QDP Arabic · Swarms Launchpad Arabic · Lark Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
