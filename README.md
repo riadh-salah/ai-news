@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/343-14-12-2026 -- 12-AM.html`](news/343-14-12-2026%20--%2012-AM.html) — أحدث إصدار #343 (Paid Adaptive Credits Arabic · InFlow Agent Payments Arabic · MuleRun Creator Studio Arabic · SerenAI Pay-Per-Call Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/344-14-12-2026 -- 08-AM.html`](news/344-14-12-2026%20--%2008-AM.html) — أحدث إصدار #344 (OpenAGI Lux Arabic · Castari Arabic · Paygent Arabic · Microsoft Copilot Studio External Agents Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
