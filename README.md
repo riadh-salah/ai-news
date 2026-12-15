@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/345-14-12-2026 -- 04-PM.html`](news/345-14-12-2026%20--%2004-PM.html) — أحدث إصدار #345 (Claude Integrations Arabic · Questflow QDP Arabic · Swarms Launchpad Arabic · Lark Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/346-15-12-2026 -- 12-AM.html`](news/346-15-12-2026%20--%2012-AM.html) — أحدث إصدار #346 (HiMarket Arabic · AtScale MCP Arabic · Google Remote MCP Arabic · Keyfactor Command MCP Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
