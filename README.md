@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/346-15-12-2026 -- 12-AM.html`](news/346-15-12-2026%20--%2012-AM.html) — أحدث إصدار #346 (HiMarket Arabic · AtScale MCP Arabic · Google Remote MCP Arabic · Keyfactor Command MCP Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/347-15-12-2026 -- 08-AM.html`](news/347-15-12-2026%20--%2008-AM.html) — أحدث إصدار #347 (FluxA MCP Arabic · Pactory Blaxel Arabic · Firecrawl Agent Arabic · Adopt AI ZAPI Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
