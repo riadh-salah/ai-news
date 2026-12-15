@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/347-15-12-2026 -- 08-AM.html`](news/347-15-12-2026%20--%2008-AM.html) — أحدث إصدار #347 (FluxA MCP Arabic · Pactory Blaxel Arabic · Firecrawl Agent Arabic · Adopt AI ZAPI Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/348-15-12-2026 -- 04-PM.html`](news/348-15-12-2026%20--%2004-PM.html) — أحدث إصدار #348 (Agent37 Arabic · Flowglad Arabic · Kong Konnect Billing Arabic · Browserbase x402 Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
