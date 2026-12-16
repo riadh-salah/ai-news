@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/348-15-12-2026 -- 04-PM.html`](news/348-15-12-2026%20--%2004-PM.html) — أحدث إصدار #348 (Agent37 Arabic · Flowglad Arabic · Kong Konnect Billing Arabic · Browserbase x402 Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/349-16-12-2026 -- 12-AM.html`](news/349-16-12-2026%20--%2012-AM.html) — أحدث إصدار #349 (ClickUp Super Agents Arabic · ThoughtSpot Spotter Agents Arabic · AlmmaGPT Marketplace Arabic · Sentient GRID Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
