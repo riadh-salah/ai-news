@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/350-16-12-2026 -- 08-AM.html`](news/350-16-12-2026%20--%2008-AM.html) — أحدث إصدار #350 (AppZen AI Agent Studio Arabic · Blueshift Compass Launchpad Arabic · Pallet Parallel Agents Arabic · Fulcrum Lunette Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/351-16-12-2026 -- 04-PM.html`](news/351-16-12-2026%20--%2004-PM.html) — أحدث إصدار #351 (Google CC Arabic · IAS Agent Arabic · Vidu Agent Arabic · Alteryx Copilot Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
