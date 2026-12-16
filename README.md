@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/349-16-12-2026 -- 12-AM.html`](news/349-16-12-2026%20--%2012-AM.html) — أحدث إصدار #349 (ClickUp Super Agents Arabic · ThoughtSpot Spotter Agents Arabic · AlmmaGPT Marketplace Arabic · Sentient GRID Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/350-16-12-2026 -- 08-AM.html`](news/350-16-12-2026%20--%2008-AM.html) — أحدث إصدار #350 (AppZen AI Agent Studio Arabic · Blueshift Compass Launchpad Arabic · Pallet Parallel Agents Arabic · Fulcrum Lunette Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
