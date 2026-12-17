@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/352-17-12-2026 -- 12-AM.html`](news/352-17-12-2026%20--%2012-AM.html) — أحدث إصدار #352 (Decagon MCP Arabic · LangSmith Managed Agents Arabic · Google Gemini Partner Plugins Arabic · Vapi MCP Server Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/353-17-12-2026 -- 08-AM.html`](news/353-17-12-2026%20--%2008-AM.html) — أحدث إصدار #353 (Microsoft 365 Copilot MCP Arabic · Google Managed MCP Arabic · Apigee MCP Proxy Arabic · Vertex AI ApiRegistry Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
