@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/351-16-12-2026 -- 04-PM.html`](news/351-16-12-2026%20--%2004-PM.html) — أحدث إصدار #351 (Google CC Arabic · IAS Agent Arabic · Vidu Agent Arabic · Alteryx Copilot Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/352-17-12-2026 -- 12-AM.html`](news/352-17-12-2026%20--%2012-AM.html) — أحدث إصدار #352 (Decagon MCP Arabic · LangSmith Managed Agents Arabic · Google Gemini Partner Plugins Arabic · Vapi MCP Server Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
