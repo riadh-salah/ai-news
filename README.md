@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/353-17-12-2026 -- 08-AM.html`](news/353-17-12-2026%20--%2008-AM.html) — أحدث إصدار #353 (Microsoft 365 Copilot MCP Arabic · Google Managed MCP Arabic · Apigee MCP Proxy Arabic · Vertex AI ApiRegistry Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/354-17-12-2026 -- 04-PM.html`](news/354-17-12-2026%20--%2004-PM.html) — أحدث إصدار #354 (Port vMCP Arabic · StackOne MCP Events Arabic · LiveKit MCP Arabic · Copilot Studio MCP Apps Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
