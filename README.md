@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/355-18-12-2026 -- 12-AM.html`](news/355-18-12-2026%20--%2012-AM.html) — أحدث إصدار #355 (Claude Code MCP Events Arabic · GitHub Copilot CLI Agent Plugins Arabic · OpenAI Skydive Arabic · Lumo Code Proton Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/356-18-12-2026 -- 08-AM.html`](news/356-18-12-2026%20--%2008-AM.html) — أحدث إصدار #356 (Raycast Agents Arabic · Google Proactive Gemini Agent Arabic · Perplexity for Engineering Arabic · Cohere North Code Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
