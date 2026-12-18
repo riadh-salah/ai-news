@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/356-18-12-2026 -- 08-AM.html`](news/356-18-12-2026%20--%2008-AM.html) — أحدث إصدار #356 (Raycast Agents Arabic · Google Proactive Gemini Agent Arabic · Perplexity for Engineering Arabic · Cohere North Code Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/357-18-12-2026 -- 04-PM.html`](news/357-18-12-2026%20--%2004-PM.html) — أحدث إصدار #357 (Claude Duet Arabic · Google Gemini Workspace Minis Arabic · Inkling Interaction Arabic · Muse Realtime Voice Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
