@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/354-17-12-2026 -- 04-PM.html`](news/354-17-12-2026%20--%2004-PM.html) — أحدث إصدار #354 (Port vMCP Arabic · StackOne MCP Events Arabic · LiveKit MCP Arabic · Copilot Studio MCP Apps Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/355-18-12-2026 -- 12-AM.html`](news/355-18-12-2026%20--%2012-AM.html) — أحدث إصدار #355 (Claude Code MCP Events Arabic · GitHub Copilot CLI Agent Plugins Arabic · OpenAI Skydive Arabic · Lumo Code Proton Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
