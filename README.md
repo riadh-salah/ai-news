@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/359-19-12-2026 -- 08-AM.html`](news/359-19-12-2026%20--%2008-AM.html) — أحدث إصدار #359 (Meta Muse Glimmer 1.5 Arabic · OpenAI Skydive Windows Arabic · Anthropic Conjectures Grants Arabic · Anthropic ZDR Downstream Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/360-19-12-2026 -- 04-PM.html`](news/360-19-12-2026%20--%2004-PM.html) — أحدث إصدار #360 (OpenAI ChatGPT for Marketing Arabic · Perplexity Engineering Teammates Arabic · NVIDIA Nemotron Cascade-3 Arabic · Anthropic Threat Intelligence Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
