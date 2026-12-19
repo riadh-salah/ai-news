@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/358-19-12-2026 -- 12-AM.html`](news/358-19-12-2026%20--%2012-AM.html) — أحدث إصدار #358 (Google Gemini Helium Arabic · OpenAI GPT-Live-1.2 Arabic · Anthropic FlashProve Arabic · Anthropic Rattle Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/359-19-12-2026 -- 08-AM.html`](news/359-19-12-2026%20--%2008-AM.html) — أحدث إصدار #359 (Meta Muse Glimmer 1.5 Arabic · OpenAI Skydive Windows Arabic · Anthropic Conjectures Grants Arabic · Anthropic ZDR Downstream Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
