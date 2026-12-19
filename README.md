@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/357-18-12-2026 -- 04-PM.html`](news/357-18-12-2026%20--%2004-PM.html) — أحدث إصدار #357 (Claude Duet Arabic · Google Gemini Workspace Minis Arabic · Inkling Interaction Arabic · Muse Realtime Voice Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/358-19-12-2026 -- 12-AM.html`](news/358-19-12-2026%20--%2012-AM.html) — أحدث إصدار #358 (Google Gemini Helium Arabic · OpenAI GPT-Live-1.2 Arabic · Anthropic FlashProve Arabic · Anthropic Rattle Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
