@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/361-20-12-2026 -- 12-AM.html`](news/361-20-12-2026%20--%2012-AM.html) — أحدث إصدار #361 (OpenAI GPT-6.3 Astra Arabic · Google Gemini Titanium Arabic · Google Gemini Decision 2 Arabic · Anthropic Claude Explore Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/362-20-12-2026 -- 08-AM.html`](news/362-20-12-2026%20--%2008-AM.html) — أحدث إصدار #362 (Microsoft GPT-image-2.6 Flare Arabic · Google Lyria 4 Arabic · Mistral 5 Nano Flash Arabic · Anthropic Claude Live Translation Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
