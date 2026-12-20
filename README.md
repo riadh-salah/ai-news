@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/360-19-12-2026 -- 04-PM.html`](news/360-19-12-2026%20--%2004-PM.html) — أحدث إصدار #360 (OpenAI ChatGPT for Marketing Arabic · Perplexity Engineering Teammates Arabic · NVIDIA Nemotron Cascade-3 Arabic · Anthropic Threat Intelligence Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/361-20-12-2026 -- 12-AM.html`](news/361-20-12-2026%20--%2012-AM.html) — أحدث إصدار #361 (OpenAI GPT-6.3 Astra Arabic · Google Gemini Titanium Arabic · Google Gemini Decision 2 Arabic · Anthropic Claude Explore Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
