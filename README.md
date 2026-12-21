@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/364-21-12-2026 -- 12-AM.html`](news/364-21-12-2026%20--%2012-AM.html) — أحدث إصدار #364 (Google Flow Agent Arabic · DeepSeek V4.1 Flash Arabic · Anthropic Sign in with Claude Arabic · FLUX 3.1 Video Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/365-21-12-2026 -- 08-AM.html`](news/365-21-12-2026%20--%2008-AM.html) — أحدث إصدار #365 (Anthropic Claude Quick Write Arabic · Microsoft Copilot Grok Arabic · Google Antigravity Workspace Arabic · OpenAI ChatGPT Chat Work Merge Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
