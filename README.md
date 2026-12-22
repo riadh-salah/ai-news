@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/368-22-12-2026 -- 08-AM.html`](news/368-22-12-2026%20--%2008-AM.html) — أحدث إصدار #368 (Microsoft GPT-5.2 Foundry Arabic · Google Interactions API Arabic · Anthropic Bun Claude Code Arabic · Google Gemini Video SynthID Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/369-22-12-2026 -- 04-PM.html`](news/369-22-12-2026%20--%2004-PM.html) — أحدث إصدار #369 (Anthropic Claude for Chrome Arabic · Microsoft Copilot Agent Dashboard Arabic · Google Stitch Gemini 3 Arabic · Google Gemini 3 Deep Think Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
