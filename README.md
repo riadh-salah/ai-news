@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/367-22-12-2026 -- 12-AM.html`](news/367-22-12-2026%20--%2012-AM.html) — أحدث إصدار #367 (OpenAI GPT-5.2-Codex Arabic · Anthropic Skills Open Standard Arabic · Google Gemini 3 Flash Arabic · Google Disco GenTabs Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/368-22-12-2026 -- 08-AM.html`](news/368-22-12-2026%20--%2008-AM.html) — أحدث إصدار #368 (Microsoft GPT-5.2 Foundry Arabic · Google Interactions API Arabic · Anthropic Bun Claude Code Arabic · Google Gemini Video SynthID Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
