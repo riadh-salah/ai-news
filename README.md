@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/371-23-12-2026 -- 08-AM.html`](news/371-23-12-2026%20--%2008-AM.html) — أحدث إصدار #371 (Amazon Nova Act Arabic · Amazon Nova Forge Arabic · Perplexity Actionable Answers Arabic · Meta SAM Audio Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/372-23-12-2026 -- 04-PM.html`](news/372-23-12-2026%20--%2004-PM.html) — أحدث إصدار #372 (DingTalk Agent OS Arabic · Harmix PAM Arabic · Concentrix Agentic AI Arabic · Laivly Ask Sidd Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
