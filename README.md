@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/369-22-12-2026 -- 04-PM.html`](news/369-22-12-2026%20--%2004-PM.html) — أحدث إصدار #369 (Anthropic Claude for Chrome Arabic · Microsoft Copilot Agent Dashboard Arabic · Google Stitch Gemini 3 Arabic · Google Gemini 3 Deep Think Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/370-23-12-2026 -- 12-AM.html`](news/370-23-12-2026%20--%2012-AM.html) — أحدث إصدار #370 (OpenAI GPT-5.2 ChatGPT Arabic · Anthropic Claude Excel Agent Mode Arabic · Google Search Live Translation Arabic · Microsoft Foundry Tools Hub Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
