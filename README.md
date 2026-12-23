@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/370-23-12-2026 -- 12-AM.html`](news/370-23-12-2026%20--%2012-AM.html) — أحدث إصدار #370 (OpenAI GPT-5.2 ChatGPT Arabic · Anthropic Claude Excel Agent Mode Arabic · Google Search Live Translation Arabic · Microsoft Foundry Tools Hub Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/371-23-12-2026 -- 08-AM.html`](news/371-23-12-2026%20--%2008-AM.html) — أحدث إصدار #371 (Amazon Nova Act Arabic · Amazon Nova Forge Arabic · Perplexity Actionable Answers Arabic · Meta SAM Audio Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
