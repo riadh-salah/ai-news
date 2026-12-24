@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/372-23-12-2026 -- 04-PM.html`](news/372-23-12-2026%20--%2004-PM.html) — أحدث إصدار #372 (DingTalk Agent OS Arabic · Harmix PAM Arabic · Concentrix Agentic AI Arabic · Laivly Ask Sidd Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/373-24-12-2026 -- 12-AM.html`](news/373-24-12-2026%20--%2012-AM.html) — أحدث إصدار #373 (Google Opal Gemini Arabic · xAI Grok Voice Agent API Arabic · YouTube Playables Builder Arabic · OpenAI ChatGPT App Directory Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
