@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/374-24-12-2026 -- 08-AM.html`](news/374-24-12-2026%20--%2008-AM.html) — أحدث إصدار #374 (Zencoder Zenflow Arabic · Patronus Generative Simulators Arabic · Kilo App Builder Arabic · Trimble SketchUp AI Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/375-24-12-2026 -- 04-PM.html`](news/375-24-12-2026%20--%2004-PM.html) — أحدث إصدار #375 (MuleRun Creator Studio Arabic · Windsurf Wave 13 Arabic · OpenAI Skills in Codex Arabic · OpenAI Prebuilt Agents API Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
