@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/373-24-12-2026 -- 12-AM.html`](news/373-24-12-2026%20--%2012-AM.html) — أحدث إصدار #373 (Google Opal Gemini Arabic · xAI Grok Voice Agent API Arabic · YouTube Playables Builder Arabic · OpenAI ChatGPT App Directory Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/374-24-12-2026 -- 08-AM.html`](news/374-24-12-2026%20--%2008-AM.html) — أحدث إصدار #374 (Zencoder Zenflow Arabic · Patronus Generative Simulators Arabic · Kilo App Builder Arabic · Trimble SketchUp AI Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
