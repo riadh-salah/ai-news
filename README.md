@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/375-24-12-2026 -- 04-PM.html`](news/375-24-12-2026%20--%2004-PM.html) — أحدث إصدار #375 (MuleRun Creator Studio Arabic · Windsurf Wave 13 Arabic · OpenAI Skills in Codex Arabic · OpenAI Prebuilt Agents API Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/376-25-12-2026 -- 12-AM.html`](news/376-25-12-2026%20--%2012-AM.html) — أحدث إصدار #376 (OpenAI ChatGPT Codex Sound Arabic · Tencent Hy4.1 flash Arabic · H Hover Mac Arabic · Anthropic Claude 3D Builds Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
