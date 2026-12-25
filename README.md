@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/377-25-12-2026 -- 08-AM.html`](news/377-25-12-2026%20--%2008-AM.html) — أحدث إصدار #377 (ClickUp Super Agents Codegen Arabic · Firecrawl Agent Arabic · Koah Arabic · Imprezia Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/378-25-12-2026 -- 04-PM.html`](news/378-25-12-2026%20--%2004-PM.html) — أحدث إصدار #378 (AWS Frontier Agents Arabic · Opera Neon ODRA Arabic · Agentic AI Foundation AGENTS.md Arabic · Coforge EvolveOps AI Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
