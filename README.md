@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/380-26-12-2026 -- 08-AM.html`](news/380-26-12-2026%20--%2008-AM.html) — أحدث إصدار #380 (Google ADK TypeScript Arabic · Google Cloud MCP Services Arabic · Vercel AI SDK 6 ToolLoopAgent Arabic · FactSet MCP Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/381-26-12-2026 -- 04-PM.html`](news/381-26-12-2026%20--%2004-PM.html) — أحدث إصدار #381 (OpenAI Voice Agents Audio Mini Arabic · Anthropic Agent Skills Enterprise Arabic · Enterpret MCP Server Arabic · Daloopa MCP ChatGPT Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
