@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/378-25-12-2026 -- 04-PM.html`](news/378-25-12-2026%20--%2004-PM.html) — أحدث إصدار #378 (AWS Frontier Agents Arabic · Opera Neon ODRA Arabic · Agentic AI Foundation AGENTS.md Arabic · Coforge EvolveOps AI Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/379-26-12-2026 -- 12-AM.html`](news/379-26-12-2026%20--%2012-AM.html) — أحدث إصدار #379 (Google Workspace Studio Arabic · Gemini Deep Research API Arabic · Vertex AI Agent Builder Arabic · Microsoft Sales Agent Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
