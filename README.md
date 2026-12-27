@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/383-27-12-2026 -- 08-AM.html`](news/383-27-12-2026%20--%2008-AM.html) — أحدث إصدار #383 (Gemini 3 Flash Arabic · Google Interactions API Deep Research Arabic · Google Workspace Studio Arabic · Google A2UI Open Source Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/384-27-12-2026 -- 04-PM.html`](news/384-27-12-2026%20--%2004-PM.html) — أحدث إصدار #384 (OpenAI GPT-5.2 Arabic · Anthropic Skills Open Standard Arabic · NVIDIA Nemotron 3 Nano Bedrock Arabic · Amazon Kiro Autonomous Agent Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
