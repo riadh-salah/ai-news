@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/382-27-12-2026 -- 12-AM.html`](news/382-27-12-2026%20--%2012-AM.html) — أحدث إصدار #382 (Agentic AI Foundation AAIF Arabic · Amazon Bedrock AgentCore Policy Arabic · Microsoft Copilot MCP Declarative Arabic · Block goose Open Source Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/383-27-12-2026 -- 08-AM.html`](news/383-27-12-2026%20--%2008-AM.html) — أحدث إصدار #383 (Gemini 3 Flash Arabic · Google Interactions API Deep Research Arabic · Google Workspace Studio Arabic · Google A2UI Open Source Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
