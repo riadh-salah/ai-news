@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/386-28-12-2026 -- 08-AM.html`](news/386-28-12-2026%20--%2008-AM.html) — أحدث إصدار #386 (DeepSeek V3.2 Agent Reasoning Arabic · Qwen3 Coder 30B Arabic · Warp Agents 3.0 Arabic · Trigger.dev Series A Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/387-28-12-2026 -- 04-PM.html`](news/387-28-12-2026%20--%2004-PM.html) — أحدث إصدار #387 (IBM CUGA Arabic · Videotok 2.0 Arabic · Powtoon Enterprise AI Video Arabic · Adwave Agentic Editing Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
