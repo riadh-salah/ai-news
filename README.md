@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/384-27-12-2026 -- 04-PM.html`](news/384-27-12-2026%20--%2004-PM.html) — أحدث إصدار #384 (OpenAI GPT-5.2 Arabic · Anthropic Skills Open Standard Arabic · NVIDIA Nemotron 3 Nano Bedrock Arabic · Amazon Kiro Autonomous Agent Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/385-28-12-2026 -- 12-AM.html`](news/385-28-12-2026%20--%2012-AM.html) — أحدث إصدار #385 (Meta Manus Agent Acquisition Arabic · Google Gemini Video Verification SynthID Arabic · Giselle Visual AI Builder Open Source Arabic · LensAI Agent Cost Tracing Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
