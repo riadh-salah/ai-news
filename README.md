@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/385-28-12-2026 -- 12-AM.html`](news/385-28-12-2026%20--%2012-AM.html) — أحدث إصدار #385 (Meta Manus Agent Acquisition Arabic · Google Gemini Video Verification SynthID Arabic · Giselle Visual AI Builder Open Source Arabic · LensAI Agent Cost Tracing Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/386-28-12-2026 -- 08-AM.html`](news/386-28-12-2026%20--%2008-AM.html) — أحدث إصدار #386 (DeepSeek V3.2 Agent Reasoning Arabic · Qwen3 Coder 30B Arabic · Warp Agents 3.0 Arabic · Trigger.dev Series A Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
