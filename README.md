@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/388-29-12-2026 -- 12-AM.html`](news/388-29-12-2026%20--%2012-AM.html) — أحدث إصدار #388 (RetoolOS Arabic · Wrike Workmates Arabic · Snowflake Cortex AI Gateway Arabic · Esri ArcGIS MCP Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/389-29-12-2026 -- 08-AM.html`](news/389-29-12-2026%20--%2008-AM.html) — أحدث إصدار #389 (Concept Operator Arabic · Giga Envoy Arabic · AgentDesk Arabic · AgentMsgr Workspace Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
