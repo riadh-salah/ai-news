@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/387-28-12-2026 -- 04-PM.html`](news/387-28-12-2026%20--%2004-PM.html) — أحدث إصدار #387 (IBM CUGA Arabic · Videotok 2.0 Arabic · Powtoon Enterprise AI Video Arabic · Adwave Agentic Editing Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/388-29-12-2026 -- 12-AM.html`](news/388-29-12-2026%20--%2012-AM.html) — أحدث إصدار #388 (RetoolOS Arabic · Wrike Workmates Arabic · Snowflake Cortex AI Gateway Arabic · Esri ArcGIS MCP Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
