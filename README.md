@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/389-29-12-2026 -- 08-AM.html`](news/389-29-12-2026%20--%2008-AM.html) — أحدث إصدار #389 (Concept Operator Arabic · Giga Envoy Arabic · AgentDesk Arabic · AgentMsgr Workspace Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/390-29-12-2026 -- 04-PM.html`](news/390-29-12-2026%20--%2004-PM.html) — أحدث إصدار #390 (Google Antigravity Mobile Arabic · Anthropic Claude for Outlook Arabic · Anthropic Claude Science Arabic · Google Intelligent Eyewear Gemini Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
