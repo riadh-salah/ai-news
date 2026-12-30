@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/390-29-12-2026 -- 04-PM.html`](news/390-29-12-2026%20--%2004-PM.html) — أحدث إصدار #390 (Google Antigravity Mobile Arabic · Anthropic Claude for Outlook Arabic · Anthropic Claude Science Arabic · Google Intelligent Eyewear Gemini Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/391-30-12-2026 -- 12-AM.html`](news/391-30-12-2026%20--%2012-AM.html) — أحدث إصدار #391 (OpenAI Codex Cloud iOS Preview Arabic · Google Nano Banana 3 Arabic · Sand.ai MAGI-2 Arabic · Vercel Auto Routing Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
