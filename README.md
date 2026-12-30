@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/391-30-12-2026 -- 12-AM.html`](news/391-30-12-2026%20--%2012-AM.html) — أحدث إصدار #391 (OpenAI Codex Cloud iOS Preview Arabic · Google Nano Banana 3 Arabic · Sand.ai MAGI-2 Arabic · Vercel Auto Routing Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/392-30-12-2026 -- 08-AM.html`](news/392-30-12-2026%20--%2008-AM.html) — أحدث إصدار #392 (Cosmon Argus Arabic · Hindsight Flywheel Arabic · OpenAI Dots in Meetings Arabic · NVIDIA NOCA Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
