@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/392-30-12-2026 -- 08-AM.html`](news/392-30-12-2026%20--%2008-AM.html) — أحدث إصدار #392 (Cosmon Argus Arabic · Hindsight Flywheel Arabic · OpenAI Dots in Meetings Arabic · NVIDIA NOCA Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/393-30-12-2026 -- 04-PM.html`](news/393-30-12-2026%20--%2004-PM.html) — أحدث إصدار #393 (Alibaba Qwen-Audio-4 Arabic · Alibaba Qwen-Image-3.5 Arabic · ByteDance SeedWorld Arabic · Meta Muse Spark Open Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
