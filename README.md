@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/395-31-12-2026 -- 08-AM.html`](news/395-31-12-2026%20--%2008-AM.html) — أحدث إصدار #395 (xAI Grok Business Arabic · OpenAI GPT-5.2-Codex Arabic · Google Gemini 3 Flash Arabic · Google A2UI Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/396-31-12-2026 -- 04-PM.html`](news/396-31-12-2026%20--%2004-PM.html) — أحدث إصدار #396 (Microsoft Nvidia Anthropic Cloud Arabic · OpenAI Broadcom Custom Chips Arabic · OpenAI Head of Preparedness Arabic · Amazon OpenAI Investment Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
