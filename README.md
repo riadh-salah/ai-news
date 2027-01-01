@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/398-01-01-2027 -- 08-AM.html`](news/398-01-01-2027%20--%2008-AM.html) — أحدث إصدار #398 (Anthropic Claude Duet Arabic · Perplexity for Engineering Arabic · NVIDIA NOCA Arabic · Meta Muse Network Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/399-01-01-2027 -- 04-PM.html`](news/399-01-01-2027%20--%2004-PM.html) — أحدث إصدار #399 (OpenAI Operator Pro Arabic · GitHub Copilot Agent Mode Arabic · Hugging Face LeRobot Studio Arabic · Datadog LLM Observability 2 Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
