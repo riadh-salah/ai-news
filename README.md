@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/396-31-12-2026 -- 04-PM.html`](news/396-31-12-2026%20--%2004-PM.html) — أحدث إصدار #396 (Microsoft Nvidia Anthropic Cloud Arabic · OpenAI Broadcom Custom Chips Arabic · OpenAI Head of Preparedness Arabic · Amazon OpenAI Investment Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/397-01-01-2027 -- 12-AM.html`](news/397-01-01-2027%20--%2012-AM.html) — أحدث إصدار #397 (xAI Grok 5 Beta Arabic · River AI River-1-Base Arabic · Anthropic Claude Opus 5.6 Arabic · NVIDIA Dory2.0 Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
