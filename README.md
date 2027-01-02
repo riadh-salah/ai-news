@@ -5,7 +5,7 @@
 ## المحتوى
 
 - [`news/index.html`](news/index.html) — أرشيف جميع الإصدارات
-- [`news/400-02-01-2027 -- 12-AM.html`](news/400-02-01-2027%20--%2012-AM.html) — أحدث إصدار #400 (AWS Bedrock Managed Agents Codex Arabic · Coupa Autonomous Procurement Agents Arabic · Hugging Face Banyan Discovery Arabic · Google SpannerCG MCP Arabic) (4 أخبار + أفكار ربح من AI)
+- [`news/401-02-01-2027 -- 08-AM.html`](news/401-02-01-2027%20--%2008-AM.html) — أحدث إصدار #401 (Appbox MCP Arabic · Arcee Taskling Arabic · Videoo Agentic Editor Arabic · Higgsfield MCP 3.0 Arabic) (4 أخبار + أفكار ربح من AI)
 
 ## تسمية الملفات
 
